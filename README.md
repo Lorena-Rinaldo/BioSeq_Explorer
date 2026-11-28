@@ -11,17 +11,17 @@ Projeto introdutório desenvolvido por **Linda Sales e Lorena Reinaldo** no âmb
 | `calcular_gc(dna)` | Calcula a porcentagem de G e C em relação ao total de bases. |
 | `complementar_dna(dna)` | Obtém a fita complementar por pareamento A–T e C–G. |
 
-As funções aceitam letras maiúsculas e as quatro bases convencionais do DNA. Entradas vazias ou com caracteres inválidos são rejeitadas. A complementaridade mantém a ordem das posições da sequência de entrada; portanto, o resultado não é o reverso-complementar escrito no sentido 5′→3′.
+As funções aceitam letras maiúsculas e as quatro bases convencionais do DNA (`A`, `T`, `C` e `G`). Entradas vazias, que não sejam texto ou que contenham outros caracteres são rejeitadas: `validar_dna` retorna `False`, e as funções de contagem, percentual GC e complementaridade retornam `None`. A complementaridade mantém a ordem das posições da sequência de entrada; portanto, o resultado não é o reverso-complementar escrito no sentido 5′→3′.
 
 ## Instalação e uso
 
-Requer Python 3.8 ou superior e não utiliza dependências externas. Na pasta do repositório, instale o pacote em modo editável:
+Requer Python 3.8 ou superior. As funcionalidades do pacote não têm dependências de execução. Na pasta do repositório, instale o pacote em modo editável:
 
 ```bash
-python -m pip install -e .
+python -m pip install -e ".[test]"
 ```
 
-Então importe as funções do pacote:
+O extra `test` instala o pytest para executar a suíte automatizada. Para usar as funções do pacote:
 
 ```python
 from bioseq_explorer import (
@@ -48,16 +48,17 @@ True
 TACGGCAT
 ```
 
-## Verificação local
+## Testes automatizados
 
-Cada módulo pode ser executado para verificar os exemplos incluídos:
+A suíte em `tests/test_bioseq_functions.py` cobre sequências válidas de diferentes composições e comprimentos, entradas vazias, bases inválidas, letras minúsculas e valores que não são texto. Também verifica os resultados das quatro funcionalidades: validação, contagem, percentual GC e complementaridade.
+
+Execute os testes na raiz do repositório:
 
 ```bash
-python -m bioseq_explorer.validacao_dna
-python -m bioseq_explorer.contagem_dna
-python -m bioseq_explorer.percentual_gc
-python -m bioseq_explorer.complementar_dna
+pytest -v
 ```
+
+O resumo e a cobertura dos testes realizados para o segundo checkpoint estão em [`evidencias/checkpoint_2/README.md`](evidencias/checkpoint_2/README.md).
 
 ## Limitações e próximos passos
 
