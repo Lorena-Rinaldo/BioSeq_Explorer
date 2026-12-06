@@ -1,6 +1,6 @@
 # BioSeq Explorer
 
-Projeto introdutório desenvolvido por **Linda Sales e Lorena Reinaldo** no âmbito do **PyLadies Bioinformática**. O pacote reúne funções simples para validar e analisar sequências de DNA.
+Projeto introdutório desenvolvido por **Linda Sales e Lorena Rinaldo** no âmbito do **PyLadies Bioinformática**. O pacote reúne funções simples para validar e analisar sequências de DNA.
 
 ## Funcionalidades
 
@@ -66,7 +66,7 @@ Esta versão não lê arquivos FASTA, consulta bancos de dados, alinha sequênci
 
 ## Autoria
 
-**Linda Sales e Lorena Reinaldo**, dupla participante do PyLadies Bioinformática.
+**Linda Sales e Lorena Rinaldo**, dupla participante do PyLadies Bioinformática.
 
 ## Referências
 
